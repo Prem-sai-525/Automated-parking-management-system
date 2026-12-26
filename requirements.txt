@@ -1,0 +1,7 @@
+streamlit>=1.50
+pandas
+numpy
+qrcode[pil]
+opencv-python-headless
+easyocr
+fast-alpr[onnx]
